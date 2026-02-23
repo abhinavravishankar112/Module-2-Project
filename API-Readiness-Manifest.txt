@@ -1,0 +1,10 @@
+API Readiness Manifest
+
+1) Live API Documentation Link
+- https://<your-live-domain>/api-docs
+
+2) GitHub Repository Link
+- https://github.com/<your-username>/<your-repository>
+
+3) Postman Collection File
+- postman/api-tests.json
